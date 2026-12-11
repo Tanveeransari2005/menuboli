@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-deliverables/
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+tests/e2e/shots/
+tests/e2e/last-run.json
+.admin-path
+*.jks
+keystore-password.txt

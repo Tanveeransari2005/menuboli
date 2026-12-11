@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "in.menuboli.app",
+      "sha256_cert_fingerprints": ["B1:E7:8F:78:AC:67:A8:8A:90:E7:9B:AE:6E:F8:99:32:15:B3:90:D5:13:AE:29:F8:78:44:5D:D1:4C:3B:D3:43"]
+    }
+  }
+]
